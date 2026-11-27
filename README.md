@@ -29,6 +29,8 @@ Unagi Conlang Editor（うなぎエディタ）は
 
 ## 4 プロジェクトビルド方法
 1. [github](https://github.com/yuuri3/TokiPonaLanguages) からリポジトリをクローン
+   * クローン先のパスは英数字だけにしてください（例：`C:\TokiLanguages`）。
+     パスに日本語などが含まれていると、moc が `Cannot create ... Error: Illegal byte sequence` を出してビルドが失敗します。
 2. MSYS2 をインストール（[msys2.org](https://www.msys2.org/)）
 3. MSYS2 で c++ コンパイラ/CMake/Ninja をインストール
    ```
