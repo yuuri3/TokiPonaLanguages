@@ -37,10 +37,9 @@ Unagi Conlang Editor（うなぎエディタ）は
    pacman -S mingw-w64-ucrt-x86_64-gcc \
           mingw-w64-ucrt-x86_64-cmake \
           mingw-w64-ucrt-x86_64-ninja \
-          mingw-w64-ucrt-x86_64-gdb
+          mingw-w64-ucrt-x86_64-gdb \
           mingw-w64-ucrt-x86_64-qt6-base \
-          mingw-w64-ucrt-x86_64-qt6-tools \
-          mingw-w64-ucrt-x86_64-gdb
+          mingw-w64-ucrt-x86_64-qt6-tools
    ```
 4. ignore,build フォルダを作っておく
 5. CMake を用いてビルド
