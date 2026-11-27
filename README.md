@@ -42,13 +42,13 @@ Unagi Conlang Editor（うなぎエディタ）は
           mingw-w64-ucrt-x86_64-qt6-tools \
           mingw-w64-ucrt-x86_64-gdb
    ```
-5. ignore,build フォルダを作っておく
-6. CMake を用いてビルド
+4. ignore,build フォルダを作っておく
+5. CMake を用いてビルド
    ```
    cmake -S . -B build
    cmake --build build
    ```
-7. buildフォルダ下の Unagi_Editor_Ver<バージョン>.exe（例：Unagi_Editor_Ver0.6.0.exe）を実行
+6. buildフォルダ下の Unagi_Editor_Ver<バージョン>.exe（例：Unagi_Editor_Ver0.6.0.exe）を実行
 
 ## 5 使用方法
 
