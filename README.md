@@ -48,7 +48,7 @@ Unagi Conlang Editor（うなぎエディタ）は
    cmake -S . -B build
    cmake --build build
    ```
-7. buildフォルダ下の a.out.exe を実行
+7. buildフォルダ下の Unagi_Editor_Ver<バージョン>.exe（例：Unagi_Editor_Ver0.6.0.exe）を実行
 
 ## 5 使用方法
 
